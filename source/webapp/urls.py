@@ -7,7 +7,7 @@ from webapp.views.comments import CreateCommentView, UpdateCommentView, DeleteCo
 app_name = 'webapp'
 
 urlpatterns = [
-    path('', ArticleListView.as_view(), name='index'),
+    path('main/', ArticleListView.as_view(), name='index'),
     path('add-article/', CreateArticleView.as_view(), name='add-article'),
     path('article/<int:pk>/', DetailArticleView.as_view(), name='article-detail'),
     path('article/<int:pk>/update/', UpdateArticleView.as_view(), name='article-update'),

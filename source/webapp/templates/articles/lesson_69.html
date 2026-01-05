@@ -1,0 +1,29 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+
+{#<form id="myForm" action="{% url 'api_v1:action' %}" method="POST">#}
+{#    <input id="first" type="text">#}
+{#    <input id="second" type="text">#}
+{#    <button id="add" type="submit">add</button>#}
+{##}
+{#</form>#}
+{#{% url 'api_v1:action' %}#}
+
+<form id="myForm" action="{% url 'api_v1:action' %}" method="POST">
+    <input type="text">
+    <input type="text">
+    <button id="add" type="submit" data-url="{% url 'api_v1:add' %}">add</button>
+{#    <a  href="{% url 'api_v1:subtract' %}">subtract</a>#}
+{#    <a href="{% url 'api_v1:multiply' %}">multiply</a>#}
+{#    <a href="{% url 'api_v1:divide' %}">divide</a>#}
+    <h1></h1>
+</form>
+<script src="{% static 'js/task2_script.js' %}"></script>
+</body>
+</html>

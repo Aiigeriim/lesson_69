@@ -1,6 +1,6 @@
-from django.contrib.admin import action
+
 from django.contrib.auth.mixins import LoginRequiredMixin, PermissionRequiredMixin
-from django.core.exceptions import PermissionDenied
+
 from django.db.models import Q
 from django.http import JsonResponse
 from django.shortcuts import redirect, get_object_or_404
@@ -116,5 +116,7 @@ class LikeArticleView(LoginRequiredMixin, View):
         return JsonResponse({
             'likes_count': article.likes.count(),
             'action': action})
+
+
 
 

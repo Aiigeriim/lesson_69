@@ -1,7 +1,6 @@
-
 from django.urls import path
 
-from api_v1.views import get_token_view, add, subtract, multiply, divide
+from api_v1.views import get_token_view, add, subtract, multiply, divide, InputFormView
 
 app_name = 'api_v1'
 
@@ -11,5 +10,6 @@ urlpatterns = [
     path('subtract/', subtract, name='subtract'),
     path('multiply/', multiply, name='multiply'),
     path('divide/', divide, name='divide'),
+    path('', InputFormView.as_view(), name='action'),
 
 ]

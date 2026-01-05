@@ -20,13 +20,13 @@ from django.contrib import admin
 from django.urls import path, include
 
 api_urls = [
-    path('v1/', include('api_v1.urls')),
+    path('', include('api_v1.urls')),
     # path('v2/', include('api_v2.urls')),
 ]
 
 urlpatterns = [
     path('admin/', admin.site.urls),
-    path('', include('webapp.urls')),
+    path('list/', include('webapp.urls')),
     path('accounts/', include('accounts.urls')),
-    path('api/', include(api_urls)),
+    path('', include(api_urls)),
 ] + static(settings.MEDIA_URL, document_root=settings.MEDIA_ROOT)
